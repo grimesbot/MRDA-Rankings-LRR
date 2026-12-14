@@ -1,1 +1,1 @@
-const mrda_config = {"rankings_generated_utc": "2026-12-13T15:46:15.621542Z", "virtual_team_rp": 100, "ratio_cap": 4}
+const mrda_config = {"rankings_generated_utc": "2026-12-14T06:14:26.857922Z", "virtual_team_rp": 100, "ratio_cap": 4}
